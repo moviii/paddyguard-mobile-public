@@ -6,7 +6,7 @@ Browse [good first issues](https://github.com/moviii/paddyguard-mobile-public/is
 
 ### Flutter, Android and localization
 
-Work inside `paddyguard_mobile/`. Change source strings in `lib/l10n/app_{en,si,ta}.arb` and run `flutter gen-l10n`. Keep the placeholders consistent. For UI changes, use an emulator, synthetic records and a small display.
+Work inside `paddyguard_mobile/`. Change source strings in `lib/l10n/app_{en,si,ta}.arb` and run `flutter gen-l10n`. Keep the placeholders consistent. For UI changes, use an emulator, synthetic records and a small display. Report clipping, overlap or unreadable translated text with the [multilingual layout bug template](.github/ISSUE_TEMPLATE/layout_bug.md), including the locale, text scale and affected route. A written reproduction with fictional records is enough.
 
 ## Submit a change
 
